@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NELVIS SMS</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<h1>NELVIS SMS</h1>
+<label>Code administrateur<input id="token" type="password" autocomplete="off"></label>
+<p id="notice" role="status"></p>
+<section><h2>Téléphones en attente de validation</h2>
+<p class="vide">Installe l’application, donne-lui l’adresse de cette page, et son code apparaît ici. Vérifie que le code affiché ici est le même que sur le téléphone avant de valider.</p>
+<button id="refreshPair">Actualiser</button><ul id="pairings"></ul></section>
+<form id="send">
+<label>Destinataire<input id="number" type="tel" placeholder="+336…" required></label>
+<label>Message (67 unités UTF-16 maximum)<textarea id="message" maxlength="67" required></textarea></label>
+<button>Mettre en file d’attente</button>
+</form>
+<section><h2>Historique</h2><button id="refresh">Actualiser</button><ul id="history"></ul></section>
+<section><h2>Téléphones connectés</h2><button id="refreshDev">Actualiser</button><ul id="devices"></ul></section>
+</main>
+<script src="page.js"></script>
+</html>
